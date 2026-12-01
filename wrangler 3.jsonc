@@ -1,0 +1,7 @@
+{
+  "name": "nova11",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": { "directory": "./", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "nova11-db", "database_id": "COLLE_ICI_LID_DE_LA_BASE" }]
+}
