@@ -1,4 +1,3 @@
-
 {
   "name": "maison-nova",
   "main": "./worker.js",
@@ -11,6 +10,12 @@
       "/admin",
       "/admin/*"
     ]
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "nova11-db",
+      "database_id": "685155b9-fab6-4bdf-b08c-b845e1a143ca"
+    }
+  ]
 }
-
